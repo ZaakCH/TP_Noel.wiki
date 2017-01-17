@@ -2,4 +2,4 @@
 
 ### Le diagramme des cas d'utilisation
 
-![use-case](https://drive.google.com/open?id=0BxYzIvmpGeg9bzRhb2wzSkRDeEE)
+![use-case](https://raw.githubusercontent.com/aminenh/TP_Noel/master/img/diagramme_cas_utilisation_Noel.png)
