@@ -1,4 +1,6 @@
-## Welcome to the TP_Noel wiki!
+# Welcome to the TP_Noel wiki!
+
+## La conception de l'application
 
 ### Le diagramme des cas d'utilisation
 
